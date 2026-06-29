@@ -1,0 +1,5 @@
+# Зависимости серверной части (Python 3.10+)
+Flask>=3.0
+reportlab>=4.0
+openpyxl>=3.1
+# Остальное — стандартная библиотека Python (sqlite3, hashlib, hmac, json, base64)
